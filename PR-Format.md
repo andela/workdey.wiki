@@ -28,4 +28,4 @@ The description of the PR should contain the following headings and correspondin
 
 **Example**
 
-![](http://cdn.kagumba.com/music_library/Screen%20Shot%202016-03-24%20at%202.50.19%20PM.png)
+![](https://raw.githubusercontent.com/andela/bestpractices/master/img/git-naming.png?token=AQfa1L-zuISxiP4f7hh5ktYcV53cpzUJks5XEgsuwA%3D%3D)
