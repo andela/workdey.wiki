@@ -39,6 +39,6 @@ redis-server &
 ```
 rails server
 ```
-- Open your browser and go to *http://localhost:3000* to view the local site.
+- Open your browser and go to *[http://localhost:3000]()* to view the local site.
 
 
