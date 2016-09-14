@@ -30,7 +30,9 @@ Adhere to the branch naming convention for Workdey outlined in the wiki
 ```
 Story Title: Granting access for offline communication  
 
-After successful completion of tasks and payment, Taskees have the option of making their contact information visible to the Tasker.
+As a Taskee
+I want to be able to make my contact information visible to the Tasker after successful completion of tasks
+So that they can be able to contact me offline
 
 Scenario 1:  
 Given that I am a taskee 
