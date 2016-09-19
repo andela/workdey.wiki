@@ -28,7 +28,7 @@ Adhere to the branch naming convention for Workdey outlined in the wiki
 **Example:**  
  
 ```
-Story Title: Granting access for offline communication  
+Story Title: As a Taskee I should be able to grant the Tasker access for offline communication  
 
 As a Taskee
 I want to be able to make my contact information visible to the Tasker after successful completion of tasks
